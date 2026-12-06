@@ -7,6 +7,9 @@ Welcome to my independent investment research library. This repository contains 
 Monthly analysis of U.S. and Canadian macroeconomic developments, global markets, and their implications for investment decisions.
 * **[October 2026 — Macro & Market Intelligence Report (PDF)](<./macro-market-intelligence/2026-10-Macro-Market-Intelligence.pdf>)**
   * *Focus: Energy prices, Treasury yields, inflation risks, the U.S. federal interest burden, foreign Treasury demand, and implications for equity valuations.
+* **[November 2026 — Macro & Market Intelligence Report (PDF)](<./macro-market-intelligence/2026-11-Macro-Market-Intelligence.pdf>)**
+  * *Focus: U.S. Economic Growth, Persistent Inflation, Treasury Yields and Diverging U.S.–Canada Conditions.
+
 
 ## 🏛️ Commodity & Hard-Asset Research Library
 
